@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1034101138966",
+    "project_id": "cluckrush-f65ea",
+    "storage_bucket": "cluckrush-f65ea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1034101138966:android:714ea24bd3680d98a0b737",
+        "android_client_info": {
+          "package_name": "com.cold.viper.hazel.xanth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALJ6saITYWlobc0JUp9a43n8JLR19_gcE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
