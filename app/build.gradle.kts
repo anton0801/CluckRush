@@ -25,7 +25,7 @@ android {
         minSdk = 24
         targetSdk = 36
         // The last Flutter release was versionCode 29.
-        versionCode = 32
+        versionCode = 33
         versionName = "32.31.30"
     }
 

@@ -7,13 +7,9 @@
         android:required="false" />
 
     <uses-permission android:name="android.permission.INTERNET" />
-    <!-- To tell the "no internet" screen when the connection is back. -->
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-    <!-- No CAMERA permission on purpose. The WebView "take a photo" uses the system camera via
-         ACTION_IMAGE_CAPTURE, which needs no permission; but if CAMERA is DECLARED and not granted
-         at runtime, that intent throws SecurityException (see MediaStore.ACTION_IMAGE_CAPTURE).
-         tools:node="remove" also strips it if a dependency merges it in. If a page ever needs an
-         in-page webcam (getUserMedia), declare CAMERA here instead and request it at runtime. -->
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+
     <uses-permission android:name="android.permission.CAMERA" tools:node="remove" />
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
